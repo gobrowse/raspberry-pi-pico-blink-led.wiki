@@ -30,7 +30,7 @@ for more informashon go to [raspberrypi.org/documentation/rp2040/getting-started
 
 10. go to interpreter and change the interpreter to micropython (Raspberry Pi Pico) and then press install or update firmware
 
-11. after you install the firmware download blink.py and run it in thonny!
+11. after you install the firmware download [blink.py](https://github.com/gobrowse/raspberry-pi-pico-experiments/blob/main/blink.py) and run it in thonny!
  
 12. watch your raspberry pi pico onboard LED blink!
 
