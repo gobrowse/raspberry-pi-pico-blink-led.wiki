@@ -1,4 +1,4 @@
-In this project we will be setting up the raspberry pi pico and blink it's onboard LED. We will be setting up the raspberry pi pico on raspberry pi os and on windows.
+In this project we will be setting up the raspberry pi pico and blink it's onboard LED. We will be setting up the raspberry pi pico on windows.
 ***
 windows:
 1. go to [thonny.org](https://thonny.org/)
@@ -33,7 +33,4 @@ for more informashon go to [raspberrypi.org/documentation/rp2040/getting-started
 11. after you install the firmware download [blink.py](https://github.com/gobrowse/raspberry-pi-pico-experiments/blob/main/blink.py) and run it in thonny!
  
 12. watch your raspberry pi Pico onboard LED blink!
-
-***
-raspberry pi os:
 
