@@ -16,7 +16,7 @@ windows:
 ![](https://gobrowse.github.io/Screen%20Shot%202021-05-15%20at%205.57.03%20PM.png) 
 
 6. then pressing the BOOTSEL button plug in your raspberry pi pico into your computer.
-for more informashon go to [raspberrypi.org/documentation/rp2040/getting-started/](https://www.raspberrypi.org/documentation/rp2040/getting-started/)
+for more information go to [raspberrypi.org/documentation/rp2040/getting-started/](https://www.raspberrypi.org/documentation/rp2040/getting-started/)
 
 7. go to thonny
 
@@ -33,4 +33,5 @@ for more informashon go to [raspberrypi.org/documentation/rp2040/getting-started
 11. after you install the firmware download [blink.py](https://github.com/gobrowse/raspberry-pi-pico-experiments/blob/main/blink.py) and run it in thonny!
  
 12. watch your raspberry pi Pico onboard LED blink!
+
 
